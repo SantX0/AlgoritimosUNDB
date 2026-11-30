@@ -111,7 +111,7 @@ Atualize a cada commit (troque ⬜ por ✅).
 | 1 | Campo 01 — Instrumento de entrada | 16/11 | ✅ | ✅ |
 | 1 | Campo 02 — Aprofundamento | 16/11 | ✅ | ✅ |
 | 2 | Registros dos Ciclos 05, 06, 07 e 08 | 21/11 | ✅ | ✅ |
-| 2 | Checkpoint Conceitual | 21/11 | ⬜ | ⬜ |
+| 2 | Checkpoint Conceitual | 21/11 | ✅ | ✅ |
 | 2 | Campo 03 — Execução e desvios | 21/11 | ✅ | ✅ |
 | 2 | Campo 04 — Interação com IA | 21/11 | ✅ | ✅ |
 | 3 | Registros dos Ciclos 09, 10, 11 e 12 | 26/11 | ✅ | ✅ |
@@ -345,7 +345,7 @@ Fonte: Orientações do professor Rondineli durante as aulas de Algoritmos e Pro
 > ⚠️ O prazo cai num **sábado**: planeje terminar na sexta. Os campos do Ciclo 03 (Checkpoint, 03 e 04) aparecem **primeiro**, porque são a base da investigação.
 
 **Checklist do Grupo 2**
-- [ ] Checkpoint Conceitual feito conforme orientação do professor (20 min, sem consulta)
+- [x] Checkpoint Conceitual feito conforme orientação do professor (20 min, sem consulta)
 - [x] Campo 03: 2 achados com objeto, 1 desvio com causa técnica, 1 decisão com fonte
 - [x] Campo 04: ferramenta, pergunta íntegra, resumo, o que aceitei e o que questionei
 - [x] Registros dos Ciclos 05, 06, 07 e 08 com os 7 itens (devolutiva da P1 no ciclo 06)
@@ -382,19 +382,19 @@ Fonte: Orientações do professor Rondineli durante as aulas de Algoritmos e Pro
 
 | | |
 |---|---|
-| **Nome do estudante** | _…_ |
-| **Data de realização** | _…_ |
+| **Nome do estudante** | Marcos Oliveira Ferreira |
+| **Data de realização** | 30/11 |
 | **Unidade curricular** | Algoritmos e Programação |
 | **Professor(a)** | Rondineli Seba Salomão |
 
 > **INSTRUÇÕES:** Responda individualmente, sem consulta. Você tem 20 minutos. As questões avaliam seu domínio dos objetos de conhecimento do componente — não sua solução para o problema. Respostas genéricas sem ancoragem técnica não são aceitas.
 
 **QUESTÃO 1** — Objeto de conhecimento: _…_
-> _(Questão elaborada pelo professor na Proposta — Apêndice A, item 6)_
+> _Por que apresentava dificuldades na etapa de decisão durante a elaboração de fluxogramas?_
 
 **RESPOSTA:**
 
-> _…_
+> _ Minha principal dificuldade ocorria após chegar a uma estrutura de decisão, pois não conseguia definir corretamente a continuidade do fluxo, ou seja, quais ações deveriam ser executadas dependendo do resultado da condição, como alterar um dado ou apresentar determinado resultado._
 
 **QUESTÃO 2** — Objeto de conhecimento: _…_
 > _(Questão elaborada pelo professor na Proposta — Apêndice A, item 6)_
